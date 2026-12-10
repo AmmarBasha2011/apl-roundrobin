@@ -3,7 +3,7 @@
  "package": "roundrobin",
  "version": "1.0.0",
  "title": "مكتبة roundrobin للغة APL",
- "description": "مكتبة roundrobin للغة APL. كلمات عربية للغة APL تلف حزمة roundrobin.",
+ "description": "توزيع الأدوار بالتناوب بأسماء عربية: الأوزان والحالة.",
  "entry": "roundrobin_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
